@@ -1,16 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
 
-<?import javafx.scene.control.Button?>
-<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
-      fx:controller="com.example.javafx_automycka.HelloController">
-  <padding>
-    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
-  </padding>
-
-  <Label fx:id="welcomeText"/>
-  <Button text="Hello!" onAction="#onHelloButtonClick"/>
-</VBox>
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="438.0" prefWidth="789.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12">
+  <columnConstraints>
+    <ColumnConstraints hgrow="SOMETIMES" maxWidth="524.4" minWidth="10.0" prefWidth="282.0" />
+    <ColumnConstraints hgrow="SOMETIMES" maxWidth="507.6" minWidth="10.0" prefWidth="507.6" />
+  </columnConstraints>
+  <rowConstraints>
+    <RowConstraints maxHeight="158.4" minHeight="6.3999971389770565" prefHeight="6.3999971389770565" vgrow="SOMETIMES" />
+    <RowConstraints maxHeight="343.4000028610229" minHeight="10.0" prefHeight="306.0" vgrow="SOMETIMES" />
+    <RowConstraints maxHeight="97.39999999999998" minHeight="10.0" prefHeight="97.39999999999998" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <MenuBar prefHeight="31.0" prefWidth="600.0" GridPane.columnSpan="2">
+        <menus>
+          <Menu mnemonicParsing="false" text="App">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Ukončit" />
+                  <MenuItem mnemonicParsing="false" text="Vyprázdnit frontu" />
+                  <MenuItem mnemonicParsing="false" text="Reset" />
+                  <MenuItem mnemonicParsing="false" text="Informace o aplikaci" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+      <VBox prefHeight="271.0" prefWidth="282.0" GridPane.rowIndex="1">
+         <children>
+            <HBox prefHeight="48.0" prefWidth="282.0">
+               <children>
+                  <Label text="SPZ auta:" />
+                  <TextField />
+               </children>
+            </HBox>
+            <HBox prefHeight="50.0" prefWidth="282.0">
+               <children>
+                  <Label text="Výběr programu" />
+                  <ChoiceBox prefWidth="150.0" />
+               </children>
+            </HBox>
+            <CheckBox mnemonicParsing="false" text="Voskování (50 Kč)" />
+         </children>
+         <padding>
+            <Insets top="70.0" />
+         </padding>
+      </VBox>
+      <VBox alignment="TOP_CENTER" prefHeight="99.0" prefWidth="507.0" GridPane.columnIndex="1" GridPane.rowIndex="2">
+         <children>
+            <Label text="Celková cena auta: 500 Kč" />
+            <Button mnemonicParsing="false" text="Zařazení auta do fronty" />
+         </children>
+      </VBox>
+      <VBox prefHeight="200.0" prefWidth="100.0" GridPane.columnIndex="1" GridPane.rowIndex="1">
+         <children>
+            <Label text="Posledně umyté auto:   [Program: Základní (100 Kč), Voskování: Ne, Celková cena: 100 Kč]" />
+            <HBox prefHeight="23.0" prefWidth="507.0" spacing="100.0">
+               <children>
+                  <Label text="Počet čekajících: 5" />
+                  <Label text="Počet umytých: 500" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+      <Label alignment="BOTTOM_LEFT" text="Auto zařazeno do fronty" GridPane.rowIndex="2" />
+   </children>
+</GridPane>
