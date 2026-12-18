@@ -155,6 +155,7 @@ public class HelloController {
         alert.showAndWait();
     }
 
+
     @FXML
     protected void ukoncitAplikaci() {
         Platform.exit();
