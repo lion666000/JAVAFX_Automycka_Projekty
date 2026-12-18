@@ -32,7 +32,7 @@
             <HBox prefHeight="48.0" prefWidth="282.0" spacing="20.0">
                <children>
                   <Label text="SPZ auta:" />
-                  <TextField fx:id="spzLabel" />
+                  <TextField fx:id="spzTextField" />
                </children>
             </HBox>
             <HBox prefHeight="50.0" prefWidth="282.0" spacing="20.0">
